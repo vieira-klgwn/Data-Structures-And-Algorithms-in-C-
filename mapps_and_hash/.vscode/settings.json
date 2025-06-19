@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "*.dbclient-js": "javascript",
+        "deque": "cpp",
+        "vector": "cpp"
+    }
+}
