@@ -1,0 +1,39 @@
+=================================================================
+                 PHARMA CORE SIMULATION REPORT
+=================================================================
+
+Medication: Paracetamol
+Simulation duration: 12.000 hours
+Therapeutic range: 34.000 - 87.000 mg/L
+Total doses administered: 3
+Report generated: 2026-11-29 01:48:58
+
+-----------------------------------------------------------------
+1. CONCENTRATION STATISTICS
+-----------------------------------------------------------------
+Peak concentration: 0.8689 mg/L at 11.600 hours
+Lowest concentration: 0.0000 mg/L at 0.000 hours
+Time-weighted average: 0.3671 mg/L
+
+-----------------------------------------------------------------
+2. TIME DISTRIBUTION
+-----------------------------------------------------------------
+Within range: 0.000 h (0.0%)
+Below minimum: 12.000 h (100.0%)
+Above maximum: 0.000 h (0.0%)
+
+-----------------------------------------------------------------
+3. THERAPEUTIC RANGE INTERVALS
+-----------------------------------------------------------------
+00:00 - 12:00  Below minimum
+
+-----------------------------------------------------------------
+4. DOSE SCHEDULE
+-----------------------------------------------------------------
+Dose 1: 20.000 mg at 3.000 hours
+Dose 2: 20.000 mg at 7.000 hours
+Dose 3: 20.000 mg at 11.000 hours
+
+NOTE: This is a mathematical simulation, not clinical advice.
+Being above a configured concentration limit does not by itself
+establish toxicity. Clinical interpretation is drug-specific.
